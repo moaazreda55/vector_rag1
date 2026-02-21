@@ -1,0 +1,9 @@
+.venv
+*.pyc
+helper
+.env
+book_split
+preprocessed_data
+data
+*.pdf
+uv.lock
